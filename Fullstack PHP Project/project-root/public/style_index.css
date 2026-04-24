@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    font-family: "Montserrat";
+    background: linear-gradient(to bottom, #009ace 0%, #00c2ee 70%, #ffffff 70%, #ffffff 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 50px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 95%;
+    max-width: 1100px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #3080e8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+}
+
+.add-contact {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px; 
+    cursor: pointer;
+}
+
+.add-contact .button-text {
+    background-color: #3080e8; 
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;  
+    font-weight: 600;
+    box-shadow: 0 0 6px rgba(180, 180, 180, 0.6);
+}
+.add-contact .button-text:hover {
+    background-color: #23a1f5;
+    transform: translateY(-1px);
+    transition: 0.2s;
+    box-shadow: 0 0 6px rgba(180, 180, 180, 0.6);    
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+
+}
+
+th, td {
+
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.icon-text {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+th {
+    margin-top: 5px;
+    background-color: #eeeded;
+    color: #333;
+}
+
+tr:hover {
+    background-color: #f9f9f9;
+}
+
+td a {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-weight: 500;
+
+
+}
+
+td a:hover {
+    transform: translateY(-1px);
+    transition: 0.2s;
+}
+
+td a.delete {
+    color: #e83a30;
+}
+
+td a:not(.delete) {
+    color: #3080e8;
+}
+
+
